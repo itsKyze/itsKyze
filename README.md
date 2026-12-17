@@ -48,33 +48,23 @@ I enjoy working across the whole application, from the interface and motion deta
   </tr>
 </table>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,go,rust,react,nextjs,nodejs,fastapi,postgres,docker,linux&perline=12&theme=dark" alt="" />
-</p>
+### Programming Languages
+<p align="left"><img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,cs,cpp,go,rust,php,lua,bash,powershell&theme=dark" alt="" /></p>
 
-<details>
-  <summary>See full technology stack</summary>
-  <br />
+### Frontend Development
+<p align="left"><img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,angular,svelte,astro,vite,webpack,tailwind,sass,bootstrap,materialui,redux,threejs&theme=dark" alt="" /></p>
 
-  **Programming Languages**
-  <p align="left"><img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,cs,cpp,go,rust,php,lua,bash,powershell&theme=dark" alt="" /></p>
+### Backend Development &amp; API Engineering
+<p align="left"><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,django,flask,spring,laravel,dotnet,graphql,prisma,postman&theme=dark" alt="" /></p>
 
-  **Frontend Development**
-  <p align="left"><img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,angular,svelte,astro,vite,webpack,tailwind,sass,bootstrap,materialui,redux,threejs&theme=dark" alt="" /></p>
+### Databases, Storage &amp; Data Access
+<p align="left"><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,firebase,supabase,prisma&theme=dark" alt="" /></p>
 
-  **Backend Development &amp; API Engineering**
-  <p align="left"><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,django,flask,spring,laravel,dotnet,graphql,prisma,postman&theme=dark" alt="" /></p>
+### DevOps, Cloud &amp; Infrastructure
+<p align="left"><img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,kubernetes,nginx,github,githubactions,terraform,ansible,aws,gcp,azure,prometheus,grafana,cloudflare,vercel&theme=dark" alt="" /></p>
 
-  **Databases, Storage &amp; Data Access**
-  <p align="left"><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,firebase,supabase,prisma&theme=dark" alt="" /></p>
-
-  **DevOps, Cloud &amp; Infrastructure**
-  <p align="left"><img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,kubernetes,nginx,github,githubactions,terraform,ansible,aws,gcp,azure,prometheus,grafana,cloudflare,vercel&theme=dark" alt="" /></p>
-
-  **Development Tools &amp; Productivity**
-  <p align="left"><img src="https://skillicons.dev/icons?i=git,github,bitbucket,vscode,visualstudio,npm,pnpm,yarn,bun,cmake,gradle,maven&theme=dark" alt="" /></p>
-
-</details>
+### Development Tools &amp; Productivity
+<p align="left"><img src="https://skillicons.dev/icons?i=git,github,bitbucket,vscode,visualstudio,npm,pnpm,yarn,bun,cmake,gradle,maven&theme=dark" alt="" /></p>
 
 ---
 
